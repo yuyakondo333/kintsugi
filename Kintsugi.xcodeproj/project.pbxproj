@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4958A7D055C789D6FA6BEFE4 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70F3D22283A88966E8142A80 /* Enums.swift */; };
+		5FB8AA4898DDE09587901268 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7E7CCCD29E8C6BFA7C728CE /* SettingsView.swift */; };
+		6ED869FC17D0BBB8376EC674 /* Habit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7087BBBC39EE18B1855D12B /* Habit.swift */; };
+		70DC66E46CD37B04ADD48128 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A7DD76C5339B224E6B423FE /* HomeView.swift */; };
+		7A3624185011633F7CF6C938 /* KintsugiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 305320E4D79F63D43A118216 /* KintsugiApp.swift */; };
+		A8825BF3654CD771D03163E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F60174ACC46DC28CA9AA9E24 /* Assets.xcassets */; };
+		C15FDE8D1BC17EF2248EFB35 /* KintsugiTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11CDA20D45E7C11F016A6864 /* KintsugiTests.swift */; };
+		D34C0C97485E755B2B5CFBF4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28087EC0E9BA11E73DD7F7D0 /* ContentView.swift */; };
+		E116898336C7FE5A3C796279 /* Relapse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BE3A30329CCBA8DA450BF1C /* Relapse.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E039729F6173233E23A8413A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 445535F47B8045DEFD80E2A4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7A37F9AE2D8E2325BC9559E;
+			remoteInfo = Kintsugi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		11CDA20D45E7C11F016A6864 /* KintsugiTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KintsugiTests.swift; sourceTree = "<group>"; };
+		25EF73C2F21CA963E4922C68 /* Kintsugi.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Kintsugi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		28087EC0E9BA11E73DD7F7D0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2BE3A30329CCBA8DA450BF1C /* Relapse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Relapse.swift; sourceTree = "<group>"; };
+		305320E4D79F63D43A118216 /* KintsugiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KintsugiApp.swift; sourceTree = "<group>"; };
+		5A7DD76C5339B224E6B423FE /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		70F3D22283A88966E8142A80 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		A7E7CCCD29E8C6BFA7C728CE /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B7087BBBC39EE18B1855D12B /* Habit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Habit.swift; sourceTree = "<group>"; };
+		E8C7EE76EFFB2B30ECDBBBC2 /* KintsugiTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KintsugiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F60174ACC46DC28CA9AA9E24 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		025DB6852C37F7ACBD34C5A6 = {
+			isa = PBXGroup;
+			children = (
+				2FDEE5FB564D36A107C71D4C /* Kintsugi */,
+				4C64328FA82FE9E06F111EC0 /* KintsugiTests */,
+				26DE23E5B73CF6A663C37AC0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		118F2CE1D9B7CC25C840EEA8 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A7E7CCCD29E8C6BFA7C728CE /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		26DE23E5B73CF6A663C37AC0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				25EF73C2F21CA963E4922C68 /* Kintsugi.app */,
+				E8C7EE76EFFB2B30ECDBBBC2 /* KintsugiTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2FDEE5FB564D36A107C71D4C /* Kintsugi */ = {
+			isa = PBXGroup;
+			children = (
+				8BB8218386FC021A70EC6C73 /* App */,
+				D87DDE92941B285026351541 /* Kintsugi3D */,
+				7026247CDEB08BC8F951AF01 /* Models */,
+				AF0E25BBD7388D0237BA15B9 /* Resources */,
+				3056FFADDD5A4D7AF4F48AA3 /* ViewModels */,
+				9C14BF8C02059F6827442171 /* Views */,
+			);
+			path = Kintsugi;
+			sourceTree = "<group>";
+		};
+		3056FFADDD5A4D7AF4F48AA3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30A47D3729E6C581FDB61FC3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3398A4745A75C04451E40794 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		43D2C76F08FFC0A5E3474311 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		4C64328FA82FE9E06F111EC0 /* KintsugiTests */ = {
+			isa = PBXGroup;
+			children = (
+				11CDA20D45E7C11F016A6864 /* KintsugiTests.swift */,
+			);
+			path = KintsugiTests;
+			sourceTree = "<group>";
+		};
+		7026247CDEB08BC8F951AF01 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				70F3D22283A88966E8142A80 /* Enums.swift */,
+				B7087BBBC39EE18B1855D12B /* Habit.swift */,
+				2BE3A30329CCBA8DA450BF1C /* Relapse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8BB8218386FC021A70EC6C73 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				28087EC0E9BA11E73DD7F7D0 /* ContentView.swift */,
+				305320E4D79F63D43A118216 /* KintsugiApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C14BF8C02059F6827442171 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E1EE7922D61F7232A1BABB5A /* Components */,
+				EF5511EA91073F7D20C9C59F /* HabitForm */,
+				C84EA11768945D16F9429797 /* Home */,
+				B99144B03E3104D443AAA794 /* Kintsugi */,
+				3398A4745A75C04451E40794 /* Onboarding */,
+				AA111F20428C8D7EB669345D /* Relapse */,
+				118F2CE1D9B7CC25C840EEA8 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA111F20428C8D7EB669345D /* Relapse */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Relapse;
+			sourceTree = "<group>";
+		};
+		AF0E25BBD7388D0237BA15B9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F60174ACC46DC28CA9AA9E24 /* Assets.xcassets */,
+				30A47D3729E6C581FDB61FC3 /* Models */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B99144B03E3104D443AAA794 /* Kintsugi */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Kintsugi;
+			sourceTree = "<group>";
+		};
+		C84EA11768945D16F9429797 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				5A7DD76C5339B224E6B423FE /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D87DDE92941B285026351541 /* Kintsugi3D */ = {
+			isa = PBXGroup;
+			children = (
+				43D2C76F08FFC0A5E3474311 /* Shaders */,
+			);
+			path = Kintsugi3D;
+			sourceTree = "<group>";
+		};
+		E1EE7922D61F7232A1BABB5A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		EF5511EA91073F7D20C9C59F /* HabitForm */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = HabitForm;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		387BD1ABB777B0E2C6B2FCBF /* KintsugiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 637BBA564AC171C93AB665B2 /* Build configuration list for PBXNativeTarget "KintsugiTests" */;
+			buildPhases = (
+				B920A2258F44BC765C377A57 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				35D8027F08FFE0DEC7EB9C95 /* PBXTargetDependency */,
+			);
+			name = KintsugiTests;
+			packageProductDependencies = (
+			);
+			productName = KintsugiTests;
+			productReference = E8C7EE76EFFB2B30ECDBBBC2 /* KintsugiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A7A37F9AE2D8E2325BC9559E /* Kintsugi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A3D89148A28B9D5F8510C12 /* Build configuration list for PBXNativeTarget "Kintsugi" */;
+			buildPhases = (
+				7789F5E850D371940909C8F8 /* Sources */,
+				9BE6E0AB8EBC198631118C9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Kintsugi;
+			packageProductDependencies = (
+			);
+			productName = Kintsugi;
+			productReference = 25EF73C2F21CA963E4922C68 /* Kintsugi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		445535F47B8045DEFD80E2A4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					387BD1ABB777B0E2C6B2FCBF = {
+						DevelopmentTeam = "";
+					};
+					A7A37F9AE2D8E2325BC9559E = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = B5DDB9B8033979EF6B4240A7 /* Build configuration list for PBXProject "Kintsugi" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 025DB6852C37F7ACBD34C5A6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 26DE23E5B73CF6A663C37AC0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A7A37F9AE2D8E2325BC9559E /* Kintsugi */,
+				387BD1ABB777B0E2C6B2FCBF /* KintsugiTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9BE6E0AB8EBC198631118C9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8825BF3654CD771D03163E9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7789F5E850D371940909C8F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34C0C97485E755B2B5CFBF4 /* ContentView.swift in Sources */,
+				4958A7D055C789D6FA6BEFE4 /* Enums.swift in Sources */,
+				6ED869FC17D0BBB8376EC674 /* Habit.swift in Sources */,
+				70DC66E46CD37B04ADD48128 /* HomeView.swift in Sources */,
+				7A3624185011633F7CF6C938 /* KintsugiApp.swift in Sources */,
+				E116898336C7FE5A3C796279 /* Relapse.swift in Sources */,
+				5FB8AA4898DDE09587901268 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B920A2258F44BC765C377A57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C15FDE8D1BC17EF2248EFB35 /* KintsugiTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		35D8027F08FFE0DEC7EB9C95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7A37F9AE2D8E2325BC9559E /* Kintsugi */;
+			targetProxy = E039729F6173233E23A8413A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2DB860001D0E68E01620CD01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				INFOPLIST_KEY_CFBundleDisplayName = Kintsugi;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kintsugi.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6B0C8731C7170D0E9C339EF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6D93A5FC6A0F8DF3E3877923 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kintsugi.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kintsugi.app/Kintsugi";
+			};
+			name = Debug;
+		};
+		BC2AF2E4302F252CAE74B1C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C84D94892A96D0D84B893B40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				INFOPLIST_KEY_CFBundleDisplayName = Kintsugi;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kintsugi.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FDEBC4F6C020E23F22383EA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kintsugi.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kintsugi.app/Kintsugi";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		637BBA564AC171C93AB665B2 /* Build configuration list for PBXNativeTarget "KintsugiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D93A5FC6A0F8DF3E3877923 /* Debug */,
+				FDEBC4F6C020E23F22383EA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A3D89148A28B9D5F8510C12 /* Build configuration list for PBXNativeTarget "Kintsugi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C84D94892A96D0D84B893B40 /* Debug */,
+				2DB860001D0E68E01620CD01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B5DDB9B8033979EF6B4240A7 /* Build configuration list for PBXProject "Kintsugi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B0C8731C7170D0E9C339EF7 /* Debug */,
+				BC2AF2E4302F252CAE74B1C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 445535F47B8045DEFD80E2A4 /* Project object */;
+}
